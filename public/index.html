@@ -12,7 +12,34 @@
       padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
     .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .card { border: 1px solid #ccc; border-radius: 6px; padding: 12px; }
+    
+    #nav a {
+    color: #1a4f8a;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  #nav a:hover {
+    text-decoration: underline;
+  }
+  
+  #nav button {
+    margin-left: 12px;
+    padding: 8px 16px;
+    background-color: #1a4f8a;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  #nav button:hover {
+    background-color: #143d6b;
+  
+  }
+
   </style>
+  
 </head>
 <body>
   <header>
@@ -26,6 +53,9 @@
       <div id="product-list" class="products"></div>
     </section>
   </main>
+
   <script src="app.js"></script>
+  <script src="m1_auth/auth.js"></script>
+
 </body>
 </html>

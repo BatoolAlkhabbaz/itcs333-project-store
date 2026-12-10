@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Register | Campus Marketplace </title>
+    <link rel="stylesheet" href="auth.css">    
+</head>
+<body>
+
+    <header>
+        
+        <h1> Campus Marketplace </h1>
+
+        <nav>
+            <a href="../index.html"> Home </a>
+            <a href="login.html"> Login </a>
+        </nav>
+
+    </header>
+
+    <div id="error-banner" class="error-banner" role="alert"></div>
+
+    <main>
+
+        <h2> Create Account </h2>
+
+        <form id="register-form" method="post">
+
+            <div>
+                <label for="username"> Username </label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+
+            <div>
+                <label for="password"> Password </label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+
+            <button typr="submit"> Create Account </button>
+
+        </form>
+
+        <p> 
+            Already have an account? 
+            <a href="login.html"> Login </a>
+        </p>
+
+    </main>
+
+    <script src="../app.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+</html>
