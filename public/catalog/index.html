@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog | Campus Marketplace</title>
+  <style>
+    body { margin: 0; color: #172433; background: #f4f7fa; font: 1rem/1.5 Arial, sans-serif; }
+    header, main { max-width: 55rem; margin: auto; padding: 1rem; }
+    header { border-bottom: 2px solid #1a4f8a; }
+    header a { color: #1a4f8a; font-weight: bold; }
+    form, ul { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+    label, input, select { display: block; }
+    input, select, button { box-sizing: border-box; max-width: 100%; padding: .55rem; font: inherit; }
+    button { border: 1px solid #1a4f8a; border-radius: .3rem; background: white; color: #1a4f8a; cursor: pointer; }
+    ul { padding: 0; list-style: none; }
+    #detail { padding: 1rem; background: white; border: 1px solid #ccd6e1; border-radius: .5rem; }
+    #error-banner { display: none; padding: .75rem; color: #8e201c; background: #fdecea; }
+  </style>
+  <script src="/app.js" defer></script>
+  <script src="/catalog/catalog.js" defer></script>
+</head>
+<body>
+  <header><a href="/">Campus Marketplace</a></header>
+  <main>
+    <h1>Product catalog</h1>
+    <div id="error-banner" role="alert"></div>
+    <section id="catalog-list" aria-label="Browse products">
+      <form id="filters">
+        <label>Search products <input type="search" name="q"></label>
+        <label>Category <select name="category_id"><option value="">All categories</option></select></label>
+        <button type="submit">Filter products</button>
+      </form>
+      <p id="catalog-status" role="status"></p>
+      <ul id="catalog-products"></ul>
+    </section>
+    <section id="detail" aria-labelledby="detail-name" hidden>
+      <h2 id="detail-name" tabindex="-1"></h2>
+      <p id="detail-price"></p>
+      <p id="detail-stock"></p>
+      <button type="button" id="back-to-list">Back to products</button>
+    </section>
+  </main>
+</body>
+</html>
